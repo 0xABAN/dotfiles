@@ -92,7 +92,7 @@ local function start()
   -- the image dirty, so our own graphics output cannot cause a repaint loop.
   vim.on_key(function() needs_paint = true end, namespace)
   vim.api.nvim_create_autocmd("SafeState", { group = group, callback = paint })
-  vim.api.nvim_create_autocmd({ "VimResized", "WinResized", "WinScrolled", "BufEnter", "ColorScheme", "FocusGained" }, {
+  vim.api.nvim_create_autocmd({ "VimResized", "WinResized", "WinScrolled", "BufEnter", "ColorScheme" }, {
     group = group, callback = draw,
   })
   vim.api.nvim_create_autocmd("VimSuspend", { group = group, callback = hide })
