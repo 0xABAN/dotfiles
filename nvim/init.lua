@@ -1,17 +1,21 @@
-vim.o.ignorecase = true
-    vim.o.scrolloff = 8
-    vim.o.signcolumn = "yes"
-    vim.o.cursorline = true
-    vim.o.relativenumber = true
-    vim.opt.fillchars = { eob = " " }
-    vim.o.clipboard = "unnamedplus"
-
-    -- indents
-    vim.o.expandtab = true
-    vim.o.shiftwidth = 4
-    vim.o.tabstop = 4
-
 vim.g.mapleader = " "
+
+vim.o.ignorecase = true
+vim.o.smartcase = true
+vim.o.scrolloff = 8
+vim.o.signcolumn = "yes"
+vim.o.cursorline = true
+vim.o.number = true
+vim.o.relativenumber = true
+vim.opt.fillchars = { eob = " " }
+vim.o.clipboard = "unnamedplus"
+vim.o.showmode = false
+vim.o.undofile = true
+
+-- indents
+vim.o.expandtab = true
+vim.o.shiftwidth = 4
+vim.o.tabstop = 4
 
 -- to switch buffers 
 vim.keymap.set("n", "<S-h>", "<Cmd>BufferLineCyclePrev<CR>")
@@ -23,10 +27,14 @@ vim.g.everforest_enable_italic = true
 vim.g.everforest_background = "hard"
 vim.cmd.colorscheme("everforest")
 
+vim.api.nvim_create_autocmd("FileType", {
+    pattern = { "python", "typescript", "typescriptreact", "cpp", "c", "lua", 
+    "markdown" }, 
+    callback = function() vim.treesitter.start() end,
+})
+     
 -- plugins that need to be enabled manually 
-
-require("vim._core.ui2").enable({})
-
+ 
 -- remap "jk" to "esc"
 require("better_escape").setup {
     timeout = 150,
@@ -57,5 +65,6 @@ require('lualine').setup {
     }
 }
 
+require("vim._core.ui2").enable({})
 require("bufferline").setup()
-
+require("nvim-autopairs").setup()

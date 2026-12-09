@@ -16,3 +16,9 @@
 [submodule "nvim/pack/plugins/start/bufferline"]
 	path = nvim/pack/plugins/start/bufferline
 	url = https://github.com/akinsho/bufferline.nvim.git
+[submodule "nvim/pack/plugins/start/autopairs"]
+	path = nvim/pack/plugins/start/autopairs
+	url = https://github.com/windwp/nvim-autopairs.git
+[submodule "nvim/pack/plugins/start/treesitter"]
+	path = nvim/pack/plugins/start/treesitter
+	url = https://github.com/nvim-treesitter/nvim-treesitter
