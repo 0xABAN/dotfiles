@@ -1,3 +1,6 @@
 [submodule "nvim/pack/plugins/start/better-escape"]
 	path = nvim/pack/plugins/start/better-escape
 	url = https://github.com/max397574/better-escape.nvim
+[submodule "nvim/pack/plugins/start/everforest"]
+	path = nvim/pack/plugins/start/everforest
+	url = https://github.com/sainnhe/everforest.git
