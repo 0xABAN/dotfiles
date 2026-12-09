@@ -7,3 +7,12 @@
 [submodule "nvim/pack/plugins/start/lualine"]
 	path = nvim/pack/plugins/start/lualine
 	url = https://github.com/nvim-lualine/lualine.nvim.git
+[submodule "nvim/pack/plugins/start/web-devicons"]
+	path = nvim/pack/plugins/start/web-devicons
+	url = https://github.com/nvim-tree/nvim-web-devicons.git
+[submodule "nvim/pack/plugins/start/dropbar"]
+	path = nvim/pack/plugins/start/dropbar
+	url = https://github.com/Bekaboo/dropbar.nvim.git
+[submodule "nvim/pack/plugins/start/bufferline"]
+	path = nvim/pack/plugins/start/bufferline
+	url = https://github.com/akinsho/bufferline.nvim.git
