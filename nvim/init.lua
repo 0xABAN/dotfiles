@@ -23,16 +23,31 @@ vim.cmd.colorscheme("everforest")
 
 -- remap "jk" to "esc"
 require("better_escape").setup {
-	timeout = 150,
-	default_mappings = false,
-	mappings = {
-		i = {
-			j = {
-				k = "<Esc>"
-			},
-			J = {
-				K = "<Esc>"
-			}
-		}
-	}
+    timeout = 150,
+    default_mappings = false,
+    mappings = {
+        i = {
+            j = {
+                k = "<Esc>"
+            },
+            J = {
+                K = "<Esc>"
+            }
+        }
+    }
 }
+
+require('lualine').setup {
+    options = {
+        theme = "everforest"
+    },
+    sections = {
+        lualine_a = {'mode'},
+        lualine_b = {'branch', 'diff', 'diagnostics'},
+        lualine_c = {'filename'},
+        lualine_x = {'filetype'},
+        lualine_y = {'progress'},
+        lualine_z = {},
+    }
+}
+

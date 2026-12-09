@@ -4,3 +4,6 @@
 [submodule "nvim/pack/plugins/start/everforest"]
 	path = nvim/pack/plugins/start/everforest
 	url = https://github.com/sainnhe/everforest.git
+[submodule "nvim/pack/plugins/start/lualine"]
+	path = nvim/pack/plugins/start/lualine
+	url = https://github.com/nvim-lualine/lualine.nvim.git
