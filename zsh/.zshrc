@@ -14,7 +14,6 @@ HISTSIZE=10000
 SAVEHIST=10000
 setopt APPEND_HISTORY
 
-eval "$(zoxide init zsh --cmd cd)"
 source "${HOMEBREW_PREFIX:-/opt/homebrew}/share/zsh-autosuggestions/zsh-autosuggestions.zsh"
 
 _autosuggest-or-complete() {
@@ -28,3 +27,5 @@ zle -N _autosuggest-or-complete
 bindkey '^I' _autosuggest-or-complete
 
 export PATH="/Applications/Rex Beta.app/Contents/Helpers/Rex Server.rex/Contents/MacOS:$PATH"
+
+alias nvim-old='NVIM_APPNAME=nvim-old nvim'
