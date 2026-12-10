@@ -17,6 +17,13 @@ vim.o.expandtab = true
 vim.o.shiftwidth = 4
 vim.o.tabstop = 4
 
+-- python: one level inside brackets, closing bracket under the opening line
+vim.g.python_indent = {
+    open_paren = "shiftwidth()",
+    continue = "shiftwidth()",
+    closed_paren_align_last_line = false,
+}
+
 -- to switch buffers 
 vim.keymap.set("n", "<S-h>", "<Cmd>BufferLineCyclePrev<CR>")
 vim.keymap.set("n", "<S-l>", "<Cmd>BufferLineCycleNext<CR>")
@@ -27,6 +34,7 @@ vim.g.everforest_enable_italic = true
 vim.g.everforest_background = "hard"
 vim.cmd.colorscheme("everforest")
 
+-- treesitter parsing support
 vim.api.nvim_create_autocmd("FileType", {
     pattern = { "python", "typescript", "typescriptreact", "cpp", "c", "lua", 
     "markdown" }, 

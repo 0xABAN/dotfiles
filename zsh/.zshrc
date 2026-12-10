@@ -1,11 +1,11 @@
-alias dev="cd ~/Projects"
-
 alias p="pi"
 
 alias python=python3
 alias c++="c++ -std=c++23"
 
-PROMPT='%n @ mac %1~ %% '
+fastfetch 
+
+PROMPT='%F{#e69875}%n%f @ mac %1~ %% '
 
 autoload -Uz compinit && compinit
 
@@ -29,3 +29,4 @@ bindkey '^I' _autosuggest-or-complete
 export PATH="/Applications/Rex Beta.app/Contents/Helpers/Rex Server.rex/Contents/MacOS:$PATH"
 
 alias nvim-old='NVIM_APPNAME=nvim-old nvim'
+export CPATH="$HOME/include/" 
