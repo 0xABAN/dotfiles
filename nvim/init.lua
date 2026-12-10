@@ -73,6 +73,5 @@ require('lualine').setup {
     }
 }
 
-require("vim._core.ui2").enable({})
 require("bufferline").setup()
 require("nvim-autopairs").setup()
